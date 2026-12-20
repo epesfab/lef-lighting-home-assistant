@@ -18,7 +18,7 @@ jobs:
           from importlib.resources import files
 
           packages = ["bleak-retry-connector", "habluetooth"]
-          for domain in ("bluetooth", "bluetooth_adapters", "usb"):
+          for domain in ("bluetooth", "bluetooth_adapters", "usb", "hassio", "network", "zeroconf", "dhcp", "ssdp", "http", "websocket_api"):
               manifest = files("homeassistant.components") / domain / "manifest.json"
               if manifest.is_file():
                   packages.extend(json.loads(manifest.read_text()).get("requirements", []))
