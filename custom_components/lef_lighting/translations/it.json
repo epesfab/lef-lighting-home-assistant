@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Dimmer LEF Lighting",
+        "data": {
+          "name": "Nome",
+          "mac": "Indirizzo Bluetooth",
+          "pin": "PIN"
+        },
+        "data_description": {
+          "mac": "Ad esempio, AA:BB:CC:DD:EE:FF.",
+          "pin": "Inserisci il PIN di quattro cifre di questo dimmer, impostato nell’app LEF Lighting. La configurazione controlla solo il formato. Il PIN viene inviato al dimmer prima di ogni comando."
+        }
+      },
+      "reconfigure": {
+        "title": "Cambia il PIN del dimmer",
+        "data": {
+          "pin": "Nuovo PIN"
+        },
+        "data_description": {
+          "pin": "Inserisci il PIN di quattro cifre di questo dimmer, impostato nell’app LEF Lighting. La configurazione controlla solo il formato. Il PIN viene inviato al dimmer prima di ogni comando."
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Inserisci un indirizzo Bluetooth con sei coppie esadecimali.",
+      "invalid_pin": "Inserisci un PIN di quattro cifre.",
+      "invalid_name": "Inserisci un nome per la luce."
+    },
+    "abort": {
+      "already_configured": "Questo dimmer è già configurato.",
+      "reconfigure_successful": "PIN aggiornato."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rssi": {
+        "name": "Ultimo segnale Bluetooth"
+      },
+      "source": {
+        "name": "Sorgente Bluetooth"
+      },
+      "last_seen": {
+        "name": "Ultimo annuncio Bluetooth"
+      },
+      "last_success": {
+        "name": "Ultima comunicazione riuscita"
+      },
+      "last_result": {
+        "name": "Esito ultima comunicazione",
+        "state": {
+          "ok": "Riuscita",
+          "timeout": "Tempo scaduto",
+          "ble_error": "Errore Bluetooth",
+          "io_error": "Errore di comunicazione"
+        }
+      },
+      "timeouts": {
+        "name": "Timeout dalla ricarica"
+      },
+      "failures": {
+        "name": "Errori consecutivi"
+      },
+      "last_phase": {
+        "name": "Fase finale ultimo tentativo",
+        "state": {
+          "cleanup": "Pulizia connessioni",
+          "lookup": "Ricerca dimmer",
+          "connect": "Connessione Bluetooth",
+          "services": "Rilevamento servizi GATT",
+          "power": "Lettura accensione",
+          "level": "Lettura luminosità",
+          "auth": "Autenticazione",
+          "write": "Invio comando",
+          "verify": "Verifica comando",
+          "disconnect": "Disconnessione",
+          "complete": "Completata"
+        }
+      },
+      "duration_ms": {
+        "name": "Durata ultimo tentativo"
+      }
+    }
+  }
+}

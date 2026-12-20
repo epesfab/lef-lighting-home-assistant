@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LEF Lighting dimmer",
+        "data": {
+          "name": "Name",
+          "mac": "Bluetooth address",
+          "pin": "PIN"
+        },
+        "data_description": {
+          "mac": "For example, AA:BB:CC:DD:EE:FF.",
+          "pin": "Enter the four-digit PIN set for this dimmer in the LEF Lighting app. Setup checks the format only. The PIN is sent to the dimmer before each command."
+        }
+      },
+      "reconfigure": {
+        "title": "Update the dimmer PIN",
+        "data": {
+          "pin": "New PIN"
+        },
+        "data_description": {
+          "pin": "Enter the four-digit PIN set for this dimmer in the LEF Lighting app. Setup checks the format only. The PIN is sent to the dimmer before each command."
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Enter a Bluetooth address with six hexadecimal pairs.",
+      "invalid_pin": "Enter a four-digit PIN.",
+      "invalid_name": "Enter a name for the light."
+    },
+    "abort": {
+      "already_configured": "This dimmer is already configured.",
+      "reconfigure_successful": "PIN updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rssi": {
+        "name": "Last Bluetooth signal"
+      },
+      "source": {
+        "name": "Bluetooth source"
+      },
+      "last_seen": {
+        "name": "Last Bluetooth advertisement"
+      },
+      "last_success": {
+        "name": "Last successful communication"
+      },
+      "last_result": {
+        "name": "Last communication result",
+        "state": {
+          "ok": "Success",
+          "timeout": "Timeout",
+          "ble_error": "Bluetooth error",
+          "io_error": "I/O error"
+        }
+      },
+      "timeouts": {
+        "name": "Timeouts since load"
+      },
+      "failures": {
+        "name": "Consecutive failures"
+      },
+      "last_phase": {
+        "name": "Last attempt final phase",
+        "state": {
+          "cleanup": "Connection cleanup",
+          "lookup": "Device lookup",
+          "connect": "Bluetooth connection",
+          "services": "GATT service discovery",
+          "power": "Power read",
+          "level": "Brightness read",
+          "auth": "Authentication",
+          "write": "Command write",
+          "verify": "Verification",
+          "disconnect": "Disconnect",
+          "complete": "Complete"
+        }
+      },
+      "duration_ms": {
+        "name": "Last attempt duration"
+      }
+    }
+  }
+}

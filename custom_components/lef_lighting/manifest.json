@@ -1,0 +1,16 @@
+{
+  "domain": "lef_lighting",
+  "name": "LEF Lighting BLE",
+  "codeowners": [
+    "@epesfab"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "bluetooth"
+  ],
+  "documentation": "https://github.com/epesfab/lef-lighting-home-assistant",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "version": "0.3.2",
+  "issue_tracker": "https://github.com/epesfab/lef-lighting-home-assistant/issues"
+}
